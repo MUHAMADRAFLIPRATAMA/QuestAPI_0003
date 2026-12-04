@@ -1,19 +1,22 @@
 package com.example.pertemuan12
 
+import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.core.content.ContextCompat
-import android.content.pm.PackageManager
+import androidx.compose.ui.tooling.preview.Preview
 import com.example.pertemuan12.ui.theme.Pertemuan12Theme
-import com.example.pertemuan12.uicontroller.route.DataSiswaApp
+import com.example.pertemuan12.uicontroller.DataSiswaApp
 
 class MainActivity : ComponentActivity() {
     private val izinJaringanLokal =
