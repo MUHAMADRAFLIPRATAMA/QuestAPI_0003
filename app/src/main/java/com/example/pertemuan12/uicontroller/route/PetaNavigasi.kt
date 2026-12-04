@@ -6,8 +6,8 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.pertemuan12.uicontroller.view.EntrySiswaScreen
-import com.example.pertemuan12.uicontroller.view.HomeScreen
+import com.example.pertemuan12.view.EntrySiswaScreen
+import com.example.pertemuan12.view.HomeScreen
 
 @Composable
 fun DataSiswaApp(
@@ -29,6 +29,7 @@ fun HostNavigasi(
     ) {
         composable(DestinasiHome.route) {
             HomeScreen(
+                navigateToItemUpdate = {},
                 navigateToItemEntry = {
                     navController.navigate(DestinasiEntry.route)
                 }
