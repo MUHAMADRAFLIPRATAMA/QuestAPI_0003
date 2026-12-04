@@ -14,7 +14,7 @@ interface ServiceApiSiswa {
     suspend fun getSiswa(): List<DataSiswa>
 
     @GET("bacateman.php")
-    suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
+    suspend fun getSatuSiswa(@Query("id") id: Int): List<DataSiswa>
 
     @POST("insertTM.php")
     suspend fun postSiswa(@Body dataSiswa: DataSiswa): Response<Unit>
